@@ -1,3 +1,3 @@
 # Hi, I'm HyuckJoon 👋
 
-https://www.hyuckjoon.dev
+<!--https://www.hyuckjoon.dev-->
